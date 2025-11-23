@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+  <h1>Welcome to My Flask Application!</h1>
+  <p>This content is rendered from an HTML template.</p>
+  <p>Current time: {{ current_time }}</p>
+  <p>Your name is: {{ user_name }}</p>
+  <img src="{{ url_for('static', filename='images/flask_logo.png') }}" alt="Flask Logo" width="100">
+{% endblock %}

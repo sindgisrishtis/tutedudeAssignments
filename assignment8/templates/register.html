@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Register{% endblock %}
+{% block content %}
+  <h1>Register for an Account</h1>
+
+  <form method="POST" action="{{ url_for('register') }}">
+    <label for="username">Username:</label><br>
+    <input type="text" id="username" name="username" value="{{ username if username is not none else '' }}" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" value="{{ email if email is not none else '' }}" required><br><br>
+
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <button type="submit">Register</button>
+  </form>
+{% endblock %}
